@@ -24,7 +24,7 @@ todo-app/
 ├── package.json
 ├── README.md
 ├── server.js
-└── Todo_API.postman_collection.json
+└── todo-list-api.postman_collection.json
 ```
 
 ## How to Run
