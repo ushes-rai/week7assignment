@@ -37,4 +37,4 @@ todo-app/
    ```bash
    npm run dev
    ```
-4. Open `http://localhost:5000` in your browser to use the app, or import `Todo_API.postman_collection.json` into Postman to test all REST API endpoints.
+4. Open `http://localhost:5000` in your browser to use the app, or import `todo-list-api.postman_collection.json` into Postman to test all REST API endpoints.
